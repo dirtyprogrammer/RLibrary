@@ -1,0 +1,7 @@
+Package: mylabsR
+Title: Personal R Lab Code Library
+Version: 0.1.0
+Authors@R: person('Saurav', 'Sah', role=c('aut','cre'), email='saurav@example.com')
+Description: Stores and displays R lab programs.
+License: MIT
+Encoding: UTF-8

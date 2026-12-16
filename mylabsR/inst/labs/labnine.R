@@ -1,3 +1,4 @@
+#Program 9: Time Series Analysis using ARIMA and Seasonal Decomposition
 packages <- c("forecast", "ggplot2", "TSA", "tseries")
 
 for (pkg in packages) {

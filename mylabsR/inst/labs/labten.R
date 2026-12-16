@@ -1,3 +1,4 @@
+#Program 10: Interactive Visualization with plotly and Dynamic Reports with RMarkdown
 packages <- c("gapminder", "dplyr", "plotly")
 
 for (pkg in packages) {
